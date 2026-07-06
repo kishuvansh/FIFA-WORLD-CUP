@@ -1,0 +1,6 @@
+{
+  "name": "FIFA World Cup 2026 Predictor",
+  "description": "A premium sports-themed prediction game for the FIFA World Cup 2026 matches with high-score tracking, interactive team cards, and leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
